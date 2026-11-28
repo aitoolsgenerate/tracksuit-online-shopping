@@ -1,12 +1,11 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
-import path from 'path'
-import fs from 'fs'
 
-// https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [
+  base: '/tracksuit-online-shopping/',
+  plugins: [react(), tailwindcss()],
+})
     react(),
     tailwindcss(),
     // Copies src/assets into dist/ so root-relative URLs like
