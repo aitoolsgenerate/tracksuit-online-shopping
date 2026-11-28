@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Check, Minus, Plus, Ruler, Star, Truck, X } from 'lucide-react';
 import { formatPKR, PRODUCTS, SIZE_GUIDES } from '../data/catalog';
 import { Product } from '../types/store';
+import { assetUrl } from '../utils/assetUrl';
 
 interface ProductDetailModalProps {
   product: Product | null;
@@ -79,7 +80,7 @@ export function ProductDetailModal({
           <div className="md:col-span-5 space-y-3">
             <div className="aspect-[2/3] w-full rounded-lg overflow-hidden bg-zinc-100 border border-zinc-200">
               <img
-                src={product.image}
+                src={assetUrl(product.image)}
                 alt={product.name}
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover object-top"
@@ -105,7 +106,7 @@ export function ProductDetailModal({
                       }`}
                     >
                       <img
-                        src={variant.image}
+                        src={assetUrl(variant.image)}
                         alt={variant.colorway}
                         referrerPolicy="no-referrer"
                         className="w-full h-full object-cover object-top"

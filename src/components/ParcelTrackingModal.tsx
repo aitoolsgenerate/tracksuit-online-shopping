@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Check, Package, Search, Truck, X } from 'lucide-react';
 import { formatPKR } from '../data/catalog';
 import { OrderRecord } from '../types/store';
+import { assetUrl } from '../utils/assetUrl';
 
 interface ParcelTrackingModalProps {
   isOpen: boolean;
@@ -196,7 +197,7 @@ export function ParcelTrackingModal({
                   <div key={idx} className="flex items-center justify-between gap-3 text-xs">
                     <div className="flex items-center gap-2.5 min-w-0">
                       <img
-                        src={item.image}
+                        src={assetUrl(item.image)}
                         alt={item.name}
                         referrerPolicy="no-referrer"
                         className="w-9 h-12 rounded object-cover object-top bg-zinc-100 shrink-0"

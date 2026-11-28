@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Eye, Plus } from 'lucide-react';
 import { formatPKR } from '../data/catalog';
 import { Product } from '../types/store';
+import { assetUrl } from '../utils/assetUrl';
 
 interface ProductCardProps {
   product: Product;
@@ -31,7 +32,7 @@ export function ProductCard({ product, onOpenDetail, onQuickAdd }: ProductCardPr
         >
           {!imgError ? (
             <img
-              src={product.image}
+              src={assetUrl(product.image)}
               alt={product.name}
               referrerPolicy="no-referrer"
               loading="lazy"

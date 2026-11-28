@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowLeft, CheckCircle2, Minus, Plus, ShoppingBag, Trash2, X } from 'lucide-react';
 import { formatPKR } from '../data/catalog';
 import { CartItem, OrderRecord } from '../types/store';
+import { assetUrl } from '../utils/assetUrl';
 
 interface CartDrawerProps {
   isOpen: boolean;
@@ -178,7 +179,7 @@ export function CartDrawer({
                     className="py-4 first:pt-0 flex gap-3.5"
                   >
                     <img
-                      src={item.product.image}
+                      src={assetUrl(item.product.image)}
                       alt={item.product.name}
                       referrerPolicy="no-referrer"
                       className="w-20 h-28 object-cover object-top rounded-md bg-zinc-100 border border-zinc-200 shrink-0"

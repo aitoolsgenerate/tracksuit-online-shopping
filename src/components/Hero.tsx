@@ -1,5 +1,6 @@
 import { ArrowRight } from 'lucide-react';
 import { Department } from '../types/store';
+import { assetUrl } from '../utils/assetUrl';
 
 interface HeroProps {
   onSelectDepartment: (dept: Department | 'all') => void;
@@ -17,21 +18,21 @@ const DEPARTMENT_PANELS: {
     label: "Men's",
     subtitle: 'Winter Tracksuits & Puffers',
     count: '14 Styles',
-    image: '/products/mens-tracksuit-navy-drift.jpg',
+    image: 'products/mens-tracksuit-navy-drift.jpg',
   },
   {
     dept: 'women',
     label: "Women's",
     subtitle: 'Fleece Sets & Zip Hoodies',
     count: '9 Styles',
-    image: '/products/womens-tracksuit-white-navy.jpg',
+    image: 'products/womens-tracksuit-white-navy.jpg',
   },
   {
     dept: 'kids',
     label: "Kids'",
     subtitle: 'Boys & Girls Tracksuits',
     count: '8 Styles',
-    image: '/products/kids-tracksuit-sky-runner.jpg',
+    image: 'products/kids-tracksuit-sky-runner.jpg',
   },
 ];
 
@@ -110,7 +111,7 @@ export function Hero({ onSelectDepartment }: HeroProps) {
                 className="group relative rounded-xl overflow-hidden bg-zinc-200 aspect-[2/3] lg:aspect-auto lg:min-h-[420px] text-left cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950"
               >
                 <img
-                  src={panel.image}
+                  src={assetUrl(panel.image)}
                   alt={`${panel.label} tracksuit showcase`}
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
