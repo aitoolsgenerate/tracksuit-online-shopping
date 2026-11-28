@@ -1,0 +1,6 @@
+{
+  "name": "ONERWEAR — Men, Women & Kids Tracksuit Store",
+  "description": "Shop performance tracksuits, winter fleece sets, windbreakers, and puffer outerwear for Men, Women, and Kids.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
