@@ -4,8 +4,8 @@ import react from '@vitejs.plugin-react'
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/tracksuit-online-shopping/', // repository کا درست نام یہاں دیں
-})
+ base: '/tracksuit-online-shopping/',
+});
       react(),
       tailwindcss(),
       // Copies src/assets into dist/ so root-relative URLs like
